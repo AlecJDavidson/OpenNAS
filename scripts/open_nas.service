@@ -1,0 +1,15 @@
+[Unit]
+Description=open_nas NAS Management Service
+After=network.target firewalld.service nfs-server.service
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/open_nas
+ExecStart=/opt/open_nas/venv/bin/python /opt/open_nas/src/main.py
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

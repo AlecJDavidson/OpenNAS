@@ -1,0 +1,6 @@
+{
+  "database_url": "sqlite+aiosqlite:///./open_nas.db",
+  "mount_base_dir": "/mnt/open_nas",
+  "nfs_exports_path": "/etc/exports",
+  "firewall_zone": "public"
+}

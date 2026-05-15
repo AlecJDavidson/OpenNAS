@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+open_nas.db
+AGENTS.md
+.env
+.env.*
+dist/
+node_modules/
